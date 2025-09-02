@@ -3,7 +3,7 @@
 Bienvenue sur AutoLux, une landing page moderne dédiée à la location de voitures de prestige. Ce projet est réalisé avec **React** et **Tailwind CSS** pour une expérience utilisateur fluide, élégante et responsive.
 
 
-![Aperçu du site](./assets/Car.png)
+![Aperçu du site](./public/Car.png)
 
 
 ## Fonctionnalités
@@ -30,4 +30,4 @@ Bienvenue sur AutoLux, une landing page moderne dédiée à la location de voitu
    cd LandingPageCar
 
 
-![alt text](./assets/Car2.png)
+![alt text](./public/Car2.png)
